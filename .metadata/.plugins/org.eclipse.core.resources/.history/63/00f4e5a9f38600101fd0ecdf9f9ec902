@@ -1,0 +1,23 @@
+package ch12;
+
+public class Ex01_MemberInner {
+	private int speed=10;
+	
+	class MemberInner1{
+		public void move() {
+			int sno=1;
+			String name="홍길동";
+			String major="컴공";
+			System.out.println("학번은 "+sno+"이고 이름은"+name+"이며, 전공은 "+major+"입니다.");
+			System.out.println("학번은 %d이고 이름은 %s이며, 전공은 %s입니다.%n",sno,name,major);
+			System.out.println("인간형 유닛이"+speed+"속도로 이동합니다.");
+			System.out.println("인간형 유닛이 %d속도로 이동합니다.%n",speed);
+		}
+	}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

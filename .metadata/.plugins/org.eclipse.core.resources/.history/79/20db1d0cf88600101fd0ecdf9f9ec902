@@ -1,0 +1,11 @@
+package ch12;
+
+public class Ex02_Locallnner {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+        HumanCamp2 hc = new HumanCamp2();
+        hc.getMarine();
+	}
+
+}

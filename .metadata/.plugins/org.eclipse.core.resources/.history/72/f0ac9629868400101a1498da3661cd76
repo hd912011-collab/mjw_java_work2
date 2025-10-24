@@ -1,0 +1,47 @@
+package ch10.exam;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Scanner;
+
+public class StudentHashMapEx {
+
+	static Scanner sc;
+	static HashMap<String, Student> map;
+	
+	static void input() {
+		
+	}
+	static void search() {
+		
+	}
+	static void allshow() {
+		
+	}
+	
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		map=new HashMap<String, Student>();
+		sc=new Scanner(System.in);
+		boolean flag=false;
+		
+		while(true) {
+			System.out.println("입력(1),조회(2),전체보기(3),종료(4)");
+			int num=sc.nextInt();
+			
+			switch(num) {
+			case 1:input();break;
+			case 2:search();break;
+			case 3:allShow();break;
+			case 4:flag=true; break;
+			default:System.out.println("입력오류");
+			}
+			if(flag) {
+				break;
+			}
+		}
+		System.out.println("종료합니다.");
+
+	}
+
+}
